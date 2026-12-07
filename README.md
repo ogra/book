@@ -21,6 +21,23 @@ See the [releases] to download just the code of all the code listings that appea
 
 [releases]: https://github.com/rust-lang/book/releases
 
+## 日本語訳について (Japanese Translation)
+
+このブランチ (`ja-translation`) は、[rust-lang/book](https://github.com/rust-lang/book)
+の **非公式な日本語訳** です。Rust プロジェクトおよび No Starch Press による公式の翻訳ではなく、
+これらによって承認・監修されたものでもありません。
+
+This branch is an **unofficial Japanese translation** of
+[rust-lang/book](https://github.com/rust-lang/book). It is not an official
+translation, nor is it endorsed or reviewed by the Rust Project or No Starch Press.
+
+- 原文 (`src/`) は上流と同一のまま保ち、翻訳は gettext の `po/ja.po` にのみ含まれます。
+  翻訳は原文の派生物であり、上流と同じライセンス (下記) に従います。
+- 日本語版のビルド方法は `tools/build-ja.sh` を実行します (出力先: `book/ja/`)。
+- 翻訳の進め方と用語集は [TRANSLATION.md](TRANSLATION.md) と
+  [glossary-ja.md](glossary-ja.md) を参照してください。
+- 翻訳に誤りや不自然な点があれば、原文 (英語版) を正としてください。
+
 ## Requirements
 
 Building the book requires [mdBook], ideally the same version that
@@ -105,3 +122,22 @@ which is provided in `ci/dictionary.txt`. If the script produces a false
 positive (say, you used the word `BTreeMap` which the script considers invalid),
 you need to add this word to `ci/dictionary.txt` (keep the sorted order for
 consistency).
+
+## License
+
+Licensed under either of
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+  <https://www.apache.org/licenses/LICENSE-2.0>)
+- MIT license ([LICENSE-MIT](LICENSE-MIT) or <https://opensource.org/licenses/MIT>)
+
+at your option. See [COPYRIGHT](COPYRIGHT) for details.
+
+The Japanese translation (`po/ja.po`) is a derivative work of the original
+text, modified from the upstream version, and is distributed under the same
+terms. Copyright of the original text remains with The Rust Project Developers
+and the other upstream contributors.
+
+本リポジトリの日本語訳 (`po/ja.po`) は、上流の原文を翻訳・改変した派生物であり、
+上記と同じ条件 (Apache-2.0 または MIT) で配布されます。原文の著作権は
+The Rust Project Developers および上流の貢献者に帰属します。
