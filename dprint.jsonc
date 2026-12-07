@@ -21,6 +21,8 @@
     "first-edition",
     "second-edition",
     "redirects",
+    // Translation catalogs are managed by gettext tooling
+    "po",
     // has empty list items which look like headings to a formatter
     ".github/ISSUE_TEMPLATE/bug_report.md",
   ],

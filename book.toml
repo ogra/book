@@ -45,6 +45,15 @@ command = "cargo run --manifest-path packages/mdbook-trpl/Cargo.toml --bin mdboo
 command = "cargo run --manifest-path packages/mdbook-trpl/Cargo.toml --bin mdbook-trpl-listing"
 output-mode = "default"
 
+# --- Japanese translation (gettext) ---------------------------------------
+# Translations live in po/<lang>.po; `src/` stays identical to upstream.
+# Build the Japanese edition with:
+#   MDBOOK_BOOK__LANGUAGE=ja mdbook build -d book/ja
+# With `book.language` unset (English), the gettext preprocessor is a no-op.
+[preprocessor.gettext]
+after = ["links"]
+before = ["trpl-note", "trpl-listing"]
+
 [rust]
 edition = "2024"
 
